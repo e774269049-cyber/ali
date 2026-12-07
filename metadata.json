@@ -1,0 +1,8 @@
+{
+  "name": "Remix مخازن إلياس",
+  "description": "نظام أندرويد متكامل لإدارة مخزون الأدوية محلياً، يدعم الباركود، تتبع الدفعات، والتقارير بدقة عالية عبر واجهة عربية احترافية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
